@@ -2,43 +2,43 @@ Test preparation will be based upon the test scenarios highlighted in the Analys
 
 Agile testers' work together with a team of people who all feel responsible for delivering the best possible quality and who are all focused on testing the following:
 
-Business/customer-facing tests 
-Tests that define the business experts desired features and functionality 
-Test that critique the product and focus on discovering what might be lacking in the finished product so that it can be improved 
+* Business/customer-facing tests 
+* Tests that define the business experts desired features and functionality 
+* Test that critique the product and focus on discovering what might be lacking in the finished product so that it can be improved 
 
 The enrichment of test scenarios on the Sprint test plan will use the Gherkin Language syntax for example;
 
 **Requirement:**
 
-In order to access my Bank Account 
-As a customer 
-I want to be able to login, enter a valid OTP code and gain access to my account screen 
+* In order to access my Bank Account 
+*   As a customer 
+*   I want to be able to login, enter a valid OTP code and gain access to my account screen 
 
 The scenarios for positive/ negative paths for System/ System integration test in the Gherkin syntax:
 
 **Positive Path:**
 
-**Scenario: Entering a valid OTP code allows login to Account summery page **
+**Scenario: Entering a valid OTP code allows login to Account summary page **
 
-Given I have navigated to my Bank login page 
-And I click the login button 
-And I enter valid details 
-When the Request an OTP code page is displayed 
-And I click the send SMS button 
-And I enter the OTP code 
-And I enter a password and click Next 
-Then I should see the my account screen
+* Given I have navigated to my Bank login page 
+* And I click the login button 
+* And I enter valid details 
+* When the Request an OTP code page is displayed 
+* And I click the send SMS button 
+* And I enter the OTP code 
+* And I enter a password and click Next 
+* Then I should see the my account screen
 
 **Negative Path:**
 
-Given I have navigated to my Bank login page 
-And I click the login button 
-And I enter valid details 
-When the Request an OTP code page is displayed 
-And I click the send SMS button 
-And I enter an invalid OTP code "1" times 
-Then I should see the unsure face icon 
-Then I should see the OTP code Message "You've entered an incorrect code. Please try again."
+* Given I have navigated to my Bank login page 
+* And I click the login button 
+* And I enter valid details 
+* When the Request an OTP code page is displayed 
+* And I click the send SMS button 
+* And I enter an invalid OTP code "1" times 
+* Then I should see the unsure face icon 
+* Then I should see the OTP code Message "You've entered an incorrect code. Please try again."
 
 This will allow for two things; all enriched tests can be anyone assigned to testing the solution and when some of the tests are determined to be automated the syntax can be added to the Test Automation framework.
  
